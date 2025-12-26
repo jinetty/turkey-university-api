@@ -324,7 +324,7 @@ app.use(cors());
 app.use(express.json({ limit: "10mb" }));
 app.use(requestLogger);
 app.use(rateLimitMiddleware);
-app.use("/docs", express.static(path.join(__dirname, "docs")));
+app.use("/docs", express.static(path.join(import.meta.dirname, "docs")));
 
 // JSON dosyasını oku - Enhanced data kullan
 const universitiesData: University[] = JSON.parse(
